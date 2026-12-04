@@ -1,1 +1,1400 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>SenseTalk Official</title></head><body><h1>SenseTalk - Official Developer Website</h1><p>Contact: armada726@gmail.com</p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SenseTalk — Calm 3-Step Scripts for Hard Conversations</title>
+  <meta name="description" content="90 real-life scenarios, 1,080 ready-to-send 3-step empathy scripts, and Plan-B objection shields for workplace boundaries, relationship repair, and difficult talks." />
+
+  <!-- Open Graph / Social Link Preview (Reddit, YouTube, X, LinkedIn, iMessage) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SenseTalk — Calm 3-Step Scripts for Hard Conversations" />
+  <meta property="og:description" content="Never freeze when the stakes are high. 90 real-life scenarios, 1,080 structured empathy scripts & Plan-B shields — free on PC & Android." />
+  <meta property="og:image" content="https://armada726.github.io/icon-512.png" />
+  <meta property="og:url" content="https://armada726.github.io/" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" type="image/png" href="./icon-512.png" />
+  <link rel="apple-touch-icon" href="./icon-512.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#070B14" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-base: #070B14;
+      --bg-surface: #0D1424;
+      --bg-card: #121B2F;
+      --bg-card-hover: #18243E;
+      --bg-elevated: #1B2844;
+      --border-subtle: rgba(148, 178, 228, 0.14);
+      --border-strong: rgba(245, 195, 108, 0.42);
+      --text-primary: #F6F8FC;
+      --text-secondary: #B2C2DE;
+      --text-muted: #7C90B5;
+      --gold: #F5C36C;
+      --gold-soft: rgba(245, 195, 108, 0.14);
+      --cyan: #72D6FF;
+      --cyan-soft: rgba(114, 214, 255, 0.14);
+      --emerald: #4ADE9E;
+      --emerald-soft: rgba(74, 222, 158, 0.14);
+      --purple: #C09EFF;
+      --purple-soft: rgba(192, 158, 255, 0.14);
+      --rose: #FF8DA6;
+      --rose-soft: rgba(255, 141, 166, 0.14);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-card: 0 12px 34px rgba(0, 0, 0, 0.36);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(72, 145, 255, 0.10), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(245, 195, 108, 0.08), transparent 34%),
+        var(--bg-base);
+      color: var(--text-primary);
+      font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.55;
+    }
+
+    button, input, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    /* Scrollbar styling for Desktop */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 178, 228, 0.22); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(245, 195, 108, 0.45); }
+
+    /* App Shell */
+    .app-shell {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Top Navigation Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 24px;
+      background: rgba(7, 11, 20, 0.86);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      border: 1.5px solid rgba(245, 195, 108, 0.55);
+      object-fit: cover;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    .brand-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      color: #FFFFFF;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+
+    .search-wrap {
+      flex: 1;
+      max-width: 480px;
+      position: relative;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px 72px 10px 38px;
+      border-radius: 99px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(18, 27, 47, 0.85);
+      color: var(--text-primary);
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(245, 195, 108, 0.14);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    .search-kbd {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 11px;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-subtle);
+      padding: 2px 7px;
+      border-radius: 6px;
+      pointer-events: none;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 99px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .pill-btn:hover {
+      background: var(--bg-card-hover);
+      border-color: rgba(245, 195, 108, 0.45);
+    }
+
+    .pill-btn.active {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .pill-btn.cta-play {
+      background: linear-gradient(135deg, #F5C36C, #E6A647);
+      color: #090E1A;
+      border-color: #FFE4AC;
+      font-weight: 700;
+    }
+
+    .pill-btn.cta-play:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+
+    /* Domain Tabs Strip */
+    .domain-strip {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: rgba(13, 20, 36, 0.72);
+      border-bottom: 1px solid var(--border-subtle);
+      overflow-x: auto;
+    }
+
+    .domain-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 99px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(18, 27, 47, 0.7);
+      color: var(--text-secondary);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .domain-tab:hover {
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .domain-tab.active {
+      background: var(--gold);
+      color: #090E1A;
+      border-color: #FFE3A8;
+      font-weight: 700;
+    }
+
+    .domain-count {
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 99px;
+      background: rgba(0, 0, 0, 0.18);
+    }
+
+    /* Main Split Workspace (PC Desktop 2-Column) */
+    .workspace {
+      display: grid;
+      grid-template-columns: 350px 1fr;
+      flex: 1;
+      max-width: 1520px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    /* Left Scenario List Sidebar */
+    .sidebar {
+      border-right: 1px solid var(--border-subtle);
+      background: rgba(10, 15, 28, 0.55);
+      height: calc(100vh - 122px);
+      position: sticky;
+      top: 122px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar-header {
+      padding: 16px 18px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    .scenario-list {
+      overflow-y: auto;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .scenario-item {
+      text-align: left;
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid transparent;
+      background: rgba(18, 27, 47, 0.52);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .scenario-item:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-subtle);
+    }
+
+    .scenario-item.active {
+      background: linear-gradient(135deg, rgba(245, 195, 108, 0.15), rgba(18, 27, 47, 0.96));
+      border-color: var(--border-strong);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .sc-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .sc-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.38;
+      margin-bottom: 4px;
+    }
+
+    .sc-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Right Detail Workspace */
+    .detail-pane {
+      padding: 28px 36px 56px;
+      overflow-y: auto;
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, rgba(22, 33, 58, 0.92), rgba(12, 18, 34, 0.96));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px 28px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      border-radius: 99px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .badge-gold { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(245, 195, 108, 0.35); }
+    .badge-cyan { background: var(--cyan-soft); color: var(--cyan); border: 1px solid rgba(114, 214, 255, 0.30); }
+
+    .hero-title {
+      font-family: 'Playfair Display', 'Noto Sans KR', serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .hero-desc {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      max-width: 780px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 26px 0 12px;
+    }
+
+    .section-heading h2 {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .section-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* 4 Emotion Branches Grid */
+    .branches-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .branch-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .branch-btn:hover {
+      background: var(--bg-card-hover);
+      border-color: rgba(255, 255, 255, 0.24);
+    }
+
+    .branch-btn.active {
+      background: linear-gradient(135deg, rgba(245, 195, 108, 0.16), rgba(22, 33, 58, 0.98));
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px rgba(245, 195, 108, 0.25);
+    }
+
+    .branch-emoji {
+      font-size: 22px;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .branch-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .branch-btn.active .branch-num { color: var(--gold); }
+
+    .branch-tag {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    /* Psychology Insight Bar */
+    .insight-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .insight-card {
+      padding: 15px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(18, 27, 47, 0.72);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .insight-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .insight-label.cyan { color: var(--cyan); }
+    .insight-label.emerald { color: var(--emerald); }
+
+    .insight-text {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Mode Selector + Copy Toolbar */
+    .script-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .mode-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .mode-tabs {
+      display: inline-flex;
+      background: rgba(7, 11, 20, 0.7);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+      gap: 4px;
+    }
+
+    .mode-tab {
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .mode-tab:hover { color: #FFFFFF; }
+    .mode-tab.active {
+      background: var(--bg-elevated);
+      color: var(--gold);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .copy-all-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 12px;
+      border: 1px solid #FFE2A4;
+      background: linear-gradient(135deg, #F5C36C, #E4A23F);
+      color: #090E1A;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .copy-all-btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .copy-all-btn.copied {
+      background: linear-gradient(135deg, #2AD191, #19A871);
+      border-color: #9CFFDA;
+      color: #FFFFFF;
+    }
+
+    /* Script Steps */
+    .steps-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .step-card {
+      position: relative;
+      padding: 15px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-left: 3.5px solid var(--cyan);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .step-card:hover { background: var(--bg-card-hover); }
+    .step-card.s2 { border-left-color: var(--gold); }
+    .step-card.s3 { border-left-color: var(--emerald); }
+    .step-card.s4 { border-left-color: var(--purple); }
+
+    .step-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+      color: var(--cyan);
+    }
+
+    .step-card.s2 .step-kicker { color: var(--gold); }
+    .step-card.s3 .step-kicker { color: var(--emerald); }
+    .step-card.s4 .step-kicker { color: var(--purple); }
+
+    .step-body {
+      font-size: 15px;
+      color: #FFFFFF;
+      line-height: 1.55;
+      font-weight: 500;
+    }
+
+    .copy-mini-btn {
+      flex-shrink: 0;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .copy-mini-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* Quick PC Draft Customizer */
+    .editor-wrap {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .editor-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .draft-textarea {
+      width: 100%;
+      min-height: 98px;
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(7, 11, 20, 0.78);
+      color: var(--text-primary);
+      font-size: 14px;
+      line-height: 1.55;
+      resize: vertical;
+      outline: none;
+    }
+
+    .draft-textarea:focus {
+      border-color: var(--gold);
+    }
+
+    /* Plan-B Objection Shields */
+    .objections-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .obj-card {
+      background: linear-gradient(160deg, rgba(30, 24, 52, 0.85), rgba(15, 20, 36, 0.94));
+      border: 1px solid rgba(192, 158, 255, 0.28);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .obj-type {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--purple);
+    }
+
+    .obj-pushback {
+      font-size: 13.5px;
+      color: #FFD7E0;
+      background: rgba(255, 141, 166, 0.09);
+      border-left: 2.5px solid var(--rose);
+      padding: 9px 12px;
+      border-radius: 0 9px 9px 0;
+      font-style: italic;
+    }
+
+    .obj-counter {
+      font-size: 14px;
+      color: #FFFFFF;
+      line-height: 1.5;
+      font-weight: 500;
+      flex: 1;
+    }
+
+    .obj-tip {
+      font-size: 12.5px;
+      color: var(--emerald);
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Android App Promo Footer Banner */
+    .promo-banner {
+      margin-top: 32px;
+      padding: 22px 26px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(245, 195, 108, 0.14), rgba(22, 33, 58, 0.92));
+      border: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .promo-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      max-width: 640px;
+    }
+
+    .promo-left img {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      border: 1.5px solid var(--gold);
+    }
+
+    .promo-left h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 3px;
+    }
+
+    .promo-left p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: #14362B;
+      border: 1px solid var(--emerald);
+      color: #E8FFF6;
+      padding: 12px 22px;
+      border-radius: 99px;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+      z-index: 200;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Loading & Empty States */
+    .empty-state {
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    /* Responsive Mobile / Tablet Layout */
+    @media (max-width: 980px) {
+      .topbar { flex-wrap: wrap; padding: 12px 16px; }
+      .search-wrap { order: 3; max-width: 100%; flex-basis: 100%; }
+      .domain-strip { padding: 10px 16px; }
+      .workspace { grid-template-columns: 1fr; }
+      .sidebar {
+        position: static;
+        height: auto;
+        max-height: 290px;
+        border-right: none;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+      .detail-pane { padding: 20px 16px 48px; }
+      .branches-grid, .insight-grid { grid-template-columns: 1fr; }
+      .hero-title { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img class="brand-logo" src="./icon-512.png" alt="SenseTalk Logo" />
+        <div>
+          <div class="brand-title">SenseTalk</div>
+          <div class="brand-sub" id="brandSub">PC &amp; Web Empathy Playbook</div>
+        </div>
+      </a>
+
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" class="search-input" type="search" placeholder="Search 90 scenarios (e.g., boss, boundary, apology, money)..." autocomplete="off" />
+        <span class="search-kbd">/</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="savedFilterBtn" class="pill-btn" type="button" title="Saved Scenarios">★ <span id="savedBtnLabel">Saved</span> (<span id="savedCount">0</span>)</button>
+        <button id="langToggleBtn" class="pill-btn" type="button">🌐 EN / 한국어</button>
+        <a class="pill-btn cta-play" href="https://play.google.com/store/apps/details?id=com.aistudio.sensetalk.app" target="_blank" rel="noopener">▶ Google Play</a>
+      </div>
+    </header>
+
+    <!-- 6 Relationship Domains Strip -->
+    <nav id="domainStrip" class="domain-strip" aria-label="Conversation Domains"></nav>
+
+    <!-- Main 2-Column Desktop Workspace -->
+    <main class="workspace">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <span id="sidebarLabel">Scenarios</span>
+          <span id="sidebarCount">0</span>
+        </div>
+        <div id="scenarioList" class="scenario-list">
+          <div class="empty-state">Loading SenseTalk Playbook...</div>
+        </div>
+      </aside>
+
+      <section id="detailPane" class="detail-pane">
+        <div class="empty-state">Loading 90 real-life scenarios &amp; 1,080 scripts...</div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Copied to clipboard ✓</div>
+
+  <script>
+    const UI_COPY = {
+      en: {
+        brandSub: "PC & Web Empathy Playbook",
+        searchPlaceholder: "Search 90 scenarios (e.g., manager, boundary, apology, money)...",
+        saved: "Saved",
+        allDomains: "All Scenarios",
+        scenarios: "Scenarios",
+        noMatches: "No matching scenarios found. Try another keyword.",
+        saveBtn: "Save",
+        savedBtn: "Saved ★",
+        step1Heading: "1. Choose Their Emotional State (Press 1–4)",
+        step1Hint: "Select what the other person is feeling underneath",
+        needLabel: "Underlying Psychological Need",
+        guideLabel: "Strategic Direction",
+        step2Heading: "2. Ready-to-Send Structured Script",
+        modeMessenger: "💬 Text / Slack",
+        modeSpoken: "🗣️ Spoken / Call",
+        modeBusiness: "✉️ Formal Email",
+        copyFull: "Copy Full Script",
+        copied: "Copied ✓",
+        copyLine: "Copy",
+        stepNames: ["01 · Empathy Opener", "02 · Honest Context", "03 · Clear Proposal", "04 · Warm Closing"],
+        editorTitle: "Customize Before Sending (Live Editable Draft)",
+        editorReset: "Reset Draft",
+        copyDraft: "Copy Edited Draft",
+        step3Heading: "3. Plan-B Objection Shields",
+        step3Hint: "If they still push back, reply calmly with these",
+        copyShield: "Copy Counter-Reply",
+        tipPrefix: "Coaching Tip: ",
+        promoTitle: "Want SenseTalk right on your phone with a Daily Home Widget?",
+        promoDesc: "Get offline access to all 90 scenarios, 1,080 3-step empathy scripts, and quick-copy cards on Android.",
+        promoCta: "Download on Google Play",
+        toastCopied: "Script copied to clipboard ✓",
+        domains: {
+          "비즈니스·직장": { icon: "💼", label: "Workplace" },
+          "학교·교육": { icon: "🎓", label: "School & Study" },
+          "가족관계": { icon: "🏡", label: "Family" },
+          "연애·이별": { icon: "💬", label: "Romance" },
+          "친구·대인관계": { icon: "🤝", label: "Friends" },
+          "어려운 대화": { icon: "🛡️", label: "Hard Talks" }
+        }
+      },
+      kr: {
+        brandSub: "PC·웹 공감 대화 플레이북",
+        searchPlaceholder: "90개 상황 검색 (예: 상사, 야근, 거절, 사과, 연인, 돈)...",
+        saved: "저장함",
+        allDomains: "전체 보기",
+        scenarios: "상황 목록",
+        noMatches: "검색 결과가 없습니다. 다른 키워드를 입력해 보세요.",
+        saveBtn: "저장",
+        savedBtn: "저장됨 ★",
+        step1Heading: "1. 상대의 숨은 감정 선택 (키보드 1~4)",
+        step1Hint: "상대방이 지금 가장 두려워하거나 원하는 핵심 감정",
+        needLabel: "상대의 숨은 심리 욕구",
+        guideLabel: "대화 전략 가이드",
+        step2Heading: "2. 상황별 맞춤 4단계 공감 스크립트",
+        modeMessenger: "💬 카톡·메신저",
+        modeSpoken: "🗣️ 대면·통화",
+        modeBusiness: "✉️ 공식 이메일",
+        copyFull: "전체 스크립트 복사",
+        copied: "복사 완료 ✓",
+        copyLine: "복사",
+        stepNames: ["01 · 공감 오프너", "02 · 객관적 상황", "03 · 대안 제안", "04 · 따뜻한 마무리"],
+        editorTitle: "보내기 전 바로 다듬기 (실시간 편집 가능)",
+        editorReset: "원문 복원",
+        copyDraft: "수정한 문구 복사",
+        step3Heading: "3. 돌발 반박 방어막 (Plan-B 쉴드)",
+        step3Hint: "상대가 다시 압박하거나 반박할 때의 침착한 대응법",
+        copyShield: "방어 문구 복사",
+        tipPrefix: "코칭 팁: ",
+        promoTitle: "스마트폰에서도 홈 위젯으로 매일 꺼내 쓰고 싶다면?",
+        promoDesc: "오프라인 지원, 3D 에어로 플립 덱, 홈 화면 데일리 위젯이 포함된 공식 SenseTalk 안드로이드 앱을 만나보세요.",
+        promoCta: "Google Play에서 설치",
+        toastCopied: "클립보드에 복사되었습니다 ✓",
+        domains: {
+          "비즈니스·직장": { icon: "💼", label: "비즈니스·직장" },
+          "학교·교육": { icon: "🎓", label: "학교·교육" },
+          "가족관계": { icon: "🏡", label: "가족관계" },
+          "연애·이별": { icon: "💬", label: "연애·이별" },
+          "친구·대인관계": { icon: "🤝", label: "친구·대인관계" },
+          "어려운 대화": { icon: "🛡️", label: "어려운 대화" }
+        }
+      }
+    };
+
+    const state = {
+      lang: localStorage.getItem("sensetalk_web_lang") || "en",
+      datasets: { en: null, kr: null },
+      selectedDomainId: "ALL",
+      selectedScenarioId: null,
+      selectedBranchIdx: 0,
+      selectedMode: "messenger", // messenger | spoken | business
+      searchQuery: "",
+      onlySaved: false,
+      savedIds: new Set(JSON.parse(localStorage.getItem("sensetalk_web_saved") || "[]"))
+    };
+
+    const dom = {
+      brandSub: document.getElementById("brandSub"),
+      searchInput: document.getElementById("searchInput"),
+      savedFilterBtn: document.getElementById("savedFilterBtn"),
+      savedBtnLabel: document.getElementById("savedBtnLabel"),
+      savedCount: document.getElementById("savedCount"),
+      langToggleBtn: document.getElementById("langToggleBtn"),
+      domainStrip: document.getElementById("domainStrip"),
+      sidebarLabel: document.getElementById("sidebarLabel"),
+      sidebarCount: document.getElementById("sidebarCount"),
+      scenarioList: document.getElementById("scenarioList"),
+      detailPane: document.getElementById("detailPane"),
+      toast: document.getElementById("toast")
+    };
+
+    let toastTimer = null;
+    function showToast(msg) {
+      dom.toast.textContent = msg;
+      dom.toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => dom.toast.classList.remove("show"), 2000);
+    }
+
+    async function copyText(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+      showToast(UI_COPY[state.lang].toastCopied);
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getDomainMeta(panel) {
+      const map = UI_COPY[state.lang].domains;
+      if (map[panel.name]) return map[panel.name];
+      return { icon: "✨", label: state.lang === "en" ? (panel.nameEn || panel.name) : panel.name };
+    }
+
+    async function loadDataset(lang) {
+      if (state.datasets[lang]) return state.datasets[lang];
+      const url = lang === "en" ? "./data/master_en.json" : "./data/master_kr.json";
+      const res = await fetch(url);
+      if (!res.ok) throw new Error("Failed to load dataset: " + url);
+      const json = await res.json();
+      state.datasets[lang] = json;
+      return json;
+    }
+
+    function getAllScenarios() {
+      const ds = state.datasets[state.lang];
+      if (!ds || !ds.panels) return [];
+      const list = [];
+      for (const panel of ds.panels) {
+        const meta = getDomainMeta(panel);
+        for (const s of panel.situations || []) {
+          list.push({ ...s, _panelId: panel.id, _panelName: meta.label, _panelIcon: meta.icon });
+        }
+      }
+      return list;
+    }
+
+    function getFilteredScenarios() {
+      const q = state.searchQuery.trim().toLowerCase();
+      return getAllScenarios().filter((s) => {
+        if (state.onlySaved && !state.savedIds.has(s.id)) return false;
+        if (state.selectedDomainId !== "ALL" && s._panelId !== state.selectedDomainId) return false;
+        if (!q) return true;
+        const hay = [
+          s.title, s.shortTitle, s.desc, s.target, s.topic, s._panelName,
+          ...(s.branches || []).map(b => `${b.tag} ${b.underlyingNeed}`)
+        ].join(" ").toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function renderTopChrome() {
+      const t = UI_COPY[state.lang];
+      document.documentElement.lang = state.lang === "en" ? "en" : "ko";
+      dom.brandSub.textContent = t.brandSub;
+      dom.searchInput.placeholder = t.searchPlaceholder;
+      dom.savedBtnLabel.textContent = t.saved;
+      dom.savedCount.textContent = state.savedIds.size;
+      dom.savedFilterBtn.classList.toggle("active", state.onlySaved);
+      dom.langToggleBtn.textContent = state.lang === "en" ? "🌐 한국어" : "🌐 English";
+      dom.sidebarLabel.textContent = t.scenarios;
+    }
+
+    function renderDomains() {
+      const ds = state.datasets[state.lang];
+      const t = UI_COPY[state.lang];
+      if (!ds) return;
+      const total = getAllScenarios().length;
+      let html = `<button class="domain-tab ${state.selectedDomainId === "ALL" ? "active" : ""}" data-domain="ALL">✨ ${escapeHtml(t.allDomains)} <span class="domain-count">${total}</span></button>`;
+      for (const p of ds.panels) {
+        const meta = getDomainMeta(p);
+        html += `<button class="domain-tab ${state.selectedDomainId === p.id ? "active" : ""}" data-domain="${escapeHtml(p.id)}">${meta.icon} ${escapeHtml(meta.label)} <span class="domain-count">${(p.situations || []).length}</span></button>`;
+      }
+      dom.domainStrip.innerHTML = html;
+      dom.domainStrip.querySelectorAll(".domain-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedDomainId = btn.dataset.domain;
+          state.onlySaved = false;
+          renderAll();
+        });
+      });
+    }
+
+    function renderScenarioList(filtered) {
+      const t = UI_COPY[state.lang];
+      dom.sidebarCount.textContent = filtered.length;
+      if (!filtered.length) {
+        dom.scenarioList.innerHTML = `<div class="empty-state">${escapeHtml(t.noMatches)}</div>`;
+        return;
+      }
+      if (!filtered.some(s => s.id === state.selectedScenarioId)) {
+        state.selectedScenarioId = filtered[0].id;
+        state.selectedBranchIdx = 0;
+      }
+
+      dom.scenarioList.innerHTML = filtered.map(s => {
+        const active = s.id === state.selectedScenarioId ? "active" : "";
+        const star = state.savedIds.has(s.id) ? "★" : "";
+        return `
+          <button class="scenario-item ${active}" data-id="${escapeHtml(s.id)}">
+            <div class="sc-meta">
+              <span>${s._panelIcon} ${escapeHtml(s._panelName)} · ${escapeHtml(s.target)}</span>
+              <span>${star}</span>
+            </div>
+            <div class="sc-title">${escapeHtml(s.title)}</div>
+            <div class="sc-desc">${escapeHtml(s.desc)}</div>
+          </button>
+        `;
+      }).join("");
+
+      dom.scenarioList.querySelectorAll(".scenario-item").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedScenarioId = btn.dataset.id;
+          state.selectedBranchIdx = 0;
+          renderScenarioList(filtered);
+          renderDetail(filtered);
+          if (window.innerWidth <= 980) {
+            dom.detailPane.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      });
+    }
+
+    function renderDetail(filtered) {
+      const t = UI_COPY[state.lang];
+      const sc = filtered.find(s => s.id === state.selectedScenarioId);
+      if (!sc) {
+        dom.detailPane.innerHTML = `<div class="empty-state">${escapeHtml(t.noMatches)}</div>`;
+        return;
+      }
+
+      const branches = sc.branches || [];
+      if (state.selectedBranchIdx >= branches.length) state.selectedBranchIdx = 0;
+      const br = branches[state.selectedBranchIdx] || {};
+      const lines = br[state.selectedMode] || br.messenger || br.spoken || [];
+      const fullText = lines.join(" ");
+      const objections = (br.objections && br.objections.length) ? br.objections : (sc.objections || []);
+      const isSaved = state.savedIds.has(sc.id);
+
+      dom.detailPane.innerHTML = `
+        <article class="hero-card">
+          <div class="hero-top">
+            <div>
+              <div class="hero-badges">
+                <span class="badge badge-gold">${sc._panelIcon} ${escapeHtml(sc._panelName)}</span>
+                <span class="badge badge-cyan">🎯 ${escapeHtml(sc.target)} · ${escapeHtml(sc.topic)}</span>
+              </div>
+              <h1 class="hero-title">${escapeHtml(sc.title)}</h1>
+              <p class="hero-desc">${escapeHtml(sc.desc)}</p>
+            </div>
+            <button id="bookmarkScenarioBtn" class="pill-btn ${isSaved ? "active" : ""}" type="button">
+              ${isSaved ? t.savedBtn : "☆ " + t.saveBtn}
+            </button>
+          </div>
+        </article>
+
+        <div class="section-heading">
+          <h2>${escapeHtml(t.step1Heading)}</h2>
+          <span class="section-hint">${escapeHtml(t.step1Hint)}</span>
+        </div>
+
+        <div class="branches-grid">
+          ${branches.map((b, i) => `
+            <button class="branch-btn ${i === state.selectedBranchIdx ? "active" : ""}" data-bidx="${i}" type="button">
+              <div class="branch-emoji">${escapeHtml(b.emoji || "💬")}</div>
+              <div>
+                <div class="branch-num">Option ${i + 1}</div>
+                <div class="branch-tag">${escapeHtml(b.tag)}</div>
+              </div>
+            </button>
+          `).join("")}
+        </div>
+
+        <div class="insight-grid">
+          <div class="insight-card">
+            <div class="insight-label cyan">${escapeHtml(t.needLabel)}</div>
+            <div class="insight-text">${escapeHtml(br.underlyingNeed)}</div>
+          </div>
+          <div class="insight-card">
+            <div class="insight-label emerald">${escapeHtml(t.guideLabel)}</div>
+            <div class="insight-text">${escapeHtml(br.directionGuide)}</div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <h2>${escapeHtml(t.step2Heading)}</h2>
+        </div>
+
+        <div class="script-panel">
+          <div class="mode-toolbar">
+            <div class="mode-tabs" role="tablist">
+              <button class="mode-tab ${state.selectedMode === "messenger" ? "active" : ""}" data-mode="messenger" type="button">${escapeHtml(t.modeMessenger)}</button>
+              <button class="mode-tab ${state.selectedMode === "spoken" ? "active" : ""}" data-mode="spoken" type="button">${escapeHtml(t.modeSpoken)}</button>
+              <button class="mode-tab ${state.selectedMode === "business" ? "active" : ""}" data-mode="business" type="button">${escapeHtml(t.modeBusiness)}</button>
+            </div>
+            <button id="copyAllBtn" class="copy-all-btn" type="button">📋 ${escapeHtml(t.copyFull)}</button>
+          </div>
+
+          <div class="steps-stack">
+            ${lines.map((line, i) => `
+              <div class="step-card s${i + 1}">
+                <div>
+                  <div class="step-kicker">${escapeHtml(t.stepNames[i] || `0${i + 1} · Step`)}</div>
+                  <div class="step-body">${escapeHtml(line)}</div>
+                </div>
+                <button class="copy-mini-btn" data-line-idx="${i}" type="button">${escapeHtml(t.copyLine)}</button>
+              </div>
+            `).join("")}
+          </div>
+
+          <div class="editor-wrap">
+            <div class="editor-label">
+              <span>✍️ ${escapeHtml(t.editorTitle)}</span>
+              <div style="display:flex;gap:8px;">
+                <button id="resetDraftBtn" class="copy-mini-btn" type="button">${escapeHtml(t.editorReset)}</button>
+                <button id="copyDraftBtn" class="copy-mini-btn" style="border-color:rgba(245,195,108,0.5);color:var(--gold);" type="button">${escapeHtml(t.copyDraft)}</button>
+              </div>
+            </div>
+            <textarea id="draftEditor" class="draft-textarea">${escapeHtml(fullText)}</textarea>
+          </div>
+        </div>
+
+        ${objections.length ? `
+          <div class="section-heading">
+            <h2>${escapeHtml(t.step3Heading)}</h2>
+            <span class="section-hint">${escapeHtml(t.step3Hint)}</span>
+          </div>
+          <div class="objections-grid">
+            ${objections.map((obj, idx) => `
+              <div class="obj-card">
+                <div class="obj-type">🛡️ ${escapeHtml(obj.reactionType)}</div>
+                <div class="obj-pushback">${escapeHtml(obj.partnerExpectedLine)}</div>
+                <div class="obj-counter">${escapeHtml(obj.counterScript)}</div>
+                <div style="display:flex;justify-content:flex-end;">
+                  <button class="copy-mini-btn" data-obj-idx="${idx}" type="button">📋 ${escapeHtml(t.copyShield)}</button>
+                </div>
+                <div class="obj-tip">💡 <strong>${escapeHtml(t.tipPrefix)}</strong>${escapeHtml(obj.coachingTip)}</div>
+              </div>
+            `).join("")}
+          </div>
+        ` : ""}
+
+        <footer class="promo-banner">
+          <div class="promo-left">
+            <img src="./icon-512.png" alt="SenseTalk App Icon" />
+            <div>
+              <h3>${escapeHtml(t.promoTitle)}</h3>
+              <p>${escapeHtml(t.promoDesc)}</p>
+            </div>
+          </div>
+          <a class="pill-btn cta-play" href="https://play.google.com/store/apps/details?id=com.aistudio.sensetalk.app" target="_blank" rel="noopener">
+            ▶ ${escapeHtml(t.promoCta)}
+          </a>
+        </footer>
+      `;
+
+      // Bind interactions
+      document.getElementById("bookmarkScenarioBtn").addEventListener("click", () => {
+        if (state.savedIds.has(sc.id)) state.savedIds.delete(sc.id);
+        else state.savedIds.add(sc.id);
+        localStorage.setItem("sensetalk_web_saved", JSON.stringify([...state.savedIds]));
+        renderAll();
+      });
+
+      dom.detailPane.querySelectorAll(".branch-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedBranchIdx = Number(btn.dataset.bidx);
+          renderDetail(filtered);
+        });
+      });
+
+      dom.detailPane.querySelectorAll(".mode-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedMode = btn.dataset.mode;
+          renderDetail(filtered);
+        });
+      });
+
+      const copyAllBtn = document.getElementById("copyAllBtn");
+      copyAllBtn.addEventListener("click", () => {
+        copyText(fullText);
+        copyAllBtn.classList.add("copied");
+        copyAllBtn.textContent = "✓ " + t.copied;
+        setTimeout(() => {
+          copyAllBtn.classList.remove("copied");
+          copyAllBtn.textContent = "📋 " + t.copyFull;
+        }, 1600);
+      });
+
+      dom.detailPane.querySelectorAll("[data-line-idx]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          copyText(lines[Number(btn.dataset.lineIdx)] || "");
+        });
+      });
+
+      const draftEditor = document.getElementById("draftEditor");
+      document.getElementById("resetDraftBtn").addEventListener("click", () => {
+        draftEditor.value = fullText;
+      });
+      document.getElementById("copyDraftBtn").addEventListener("click", () => {
+        copyText(draftEditor.value);
+      });
+
+      dom.detailPane.querySelectorAll("[data-obj-idx]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const raw = (objections[Number(btn.dataset.objIdx)]?.counterScript || "").replace(/^"|"$/g, "");
+          copyText(raw);
+        });
+      });
+    }
+
+    function renderAll() {
+      renderTopChrome();
+      renderDomains();
+      const filtered = getFilteredScenarios();
+      renderScenarioList(filtered);
+      renderDetail(filtered);
+    }
+
+    // Event listeners
+    dom.searchInput.addEventListener("input", (e) => {
+      state.searchQuery = e.target.value;
+      renderAll();
+    });
+
+    dom.savedFilterBtn.addEventListener("click", () => {
+      state.onlySaved = !state.onlySaved;
+      if (state.onlySaved) state.selectedDomainId = "ALL";
+      renderAll();
+    });
+
+    dom.langToggleBtn.addEventListener("click", async () => {
+      state.lang = state.lang === "en" ? "kr" : "en";
+      localStorage.setItem("sensetalk_web_lang", state.lang);
+      await loadDataset(state.lang);
+      renderAll();
+    });
+
+    // PC Power-User Keyboard Shortcuts ('/' to search, '1'-'4' to switch emotional branch)
+    window.addEventListener("keydown", (e) => {
+      const tag = (document.activeElement?.tagName || "").toLowerCase();
+      if (e.key === "/" && tag !== "input" && tag !== "textarea") {
+        e.preventDefault();
+        dom.searchInput.focus();
+      } else if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        dom.searchInput.focus();
+      } else if (["1", "2", "3", "4"].includes(e.key) && tag !== "input" && tag !== "textarea") {
+        state.selectedBranchIdx = Number(e.key) - 1;
+        renderDetail(getFilteredScenarios());
+      }
+    });
+
+    // Boot
+    (async () => {
+      try {
+        await loadDataset(state.lang);
+        renderAll();
+      } catch (err) {
+        dom.detailPane.innerHTML = `<div class="empty-state">Could not load SenseTalk data. Please serve this folder via GitHub Pages or a local web server.</div>`;
+        console.error(err);
+      }
+    })();
+  </script>
+</body>
+</html>
